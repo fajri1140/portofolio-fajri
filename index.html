@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Fajri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Portofolio</div>
+        <ul class="nav-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="beranda" class="hero-section">
+        <div class="container">
+            <div class="profile-wrapper">
+                <img src="fotoprofil2.jpeg" alt="Foto Profil" class="profile-photo">
+                
+                <div class="profile-info">
+                    <h1>FAJRI TAHSIN BUSTANI</h1>
+                    <p class="kelas">KELAS X PPLG 1</p>
+                    <p class="bio">
+                        Hallo! Saya Fajri, siswa kelas 10 PPLG 1 di SMKN 1 Purbalingga. 
+                        Saya memiliki minat di bidang pemrograman dan pengembangan perangkat lunak.
+                    </p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3>Asal Sekolah</h3>
+                            <p>SMK NEGERI 1 PURBALINGGA</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Jurusan</h3>
+                            <p>PPLG</p>
+                        </div>
+                    </div>
+
+                    <a href="https://instagram.com/fajri_tahsin" target="_blank" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i> instagram 
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="project" class="project-section">
+        <div class="container">
+            <h2 class="section-title">PROJECT</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="design">Desain</button>
+            </div>
+
+            <div class="project-grid" id="project-grid"></div>
+        </div>
+    </section>
+
+    <section id="kontak" class="form-section">
+        <div class="container">
+            <h2 class="section-title">FORM DATA DIRI</h2>
+            <p class="subtitle">Tuliskan komentar dan masukan Anda</p>
+
+            <form id="komentarForm" class="comment-form">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Nama Anda" required>
+                </div>
+
+                <div class="form-group">
+                <label for="alamat">Alamat</label>
+                <textarea
+                    id="alamat"
+                    name="alamat"
+                    rows="4"
+                    placeholder="Masukkan alamat lengkap"
+                    required>
+                    </textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="ttl">Tempat Lahir</label>
+                    <input type="text" id="ttl" placeholder="Contoh: Jakarta" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tgl_lahir">Tanggal Lahir</label>
+                    <input type="date" id="tgl_lahir" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nohp">Nomor HP</label>
+                    <input type="tel" id="nohp" placeholder="08xxxxxxxxxx" pattern="[0-9]{10,13}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="@username" pattern="^@[a-zA-Z0-9_]+$" required>
+                    <small class="info-text">Must starts with @</small>
+                </div>
+
+               <div class="password-wrapper">
+                     <div class="form-group">
+                    <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Masukkan password" required>
+                        <button type="button" id="togglePassword" class="toggle-btn">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailInput">Email (@gmail.com)</label>
+                    <input type="email" id="emailInput" placeholder="contoh@gmail.com" required>
+                    <small class="info-text">Wajib menggunakan @gmail.com</small>
+                    <p id="msgError" class="message error">❌ Error: Gunakan email @gmail.com</p>
+                    <p id="msgSuccess" class="message success">✅ Email valid!</p>
+                </div>
+
+                <div class="password-wrapper">
+                     <div class="form-group">
+                    <label for="password">Password  email</label>
+                        <input type="password" id="password" placeholder="Masukkan password gmail" required>
+                        <button type="button" id="togglePassword" class="toggle-btn">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <label for="jenis_kelamin">Jenis Kelamin : </label> <br>
+                <div class="radio-group">
+                    <label><input type="radio" name="jk" value="Laki-laki"> Laki-laki</label>
+                    <label><input type="radio" name="jk" value="Perempuan"> Perempuan</label>
+                </div>
+
+                <label for="agama">Agama : </label> <br>
+                <select name="agama" id="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="katolik">Katolik</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                    <option value="khonghucu">Khonghucu</option>
+                </select>
+
+            <div>
+                <label>Hobi :</label>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="hobi"> renang</label>
+                    <label><input type="checkbox" name="hobi"> membaca buku</label>
+                    <label><input type="checkbox" name="hobi"> coding</label>
+                </div>
+            </div>
+
+                <div class="form-group">
+                    <label for="ulasan">Komentar / Ulasan</label>
+                    <textarea id="ulasan" rows="4" placeholder="Tulis komentar Anda" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> Kirim
+                </button>
+            </form>
+
+            <div class="comments-section">
+                <div id="daftarKomentar"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Portofolio Fajri Tahsin B.</p>
+    </footer>
+
+    <script>
+        const projectData = [
+            {
+                title: "Kalkulator Sederhana",
+                category: "web",
+                image: "matchcase.png",
+                description: "Kalkulator sederhana menggunakan match case Python.",
+                link: "kalkulatormatch.py"
+            },
+            {
+                title: "Tracing Anya",
+                category: "design",
+                image: "traccing.png",
+                description: "Hasil gambar tracing di CorelDRAW.",
+                link: "anya.jpeg"
+            },
+            {
+                title: "Aplikasi Catatan Harian",
+                category: "web",
+                image: "kalkulator.png",
+                description: "kode tersebut merupakan aplikasi kalkulator sederhana.",
+                link: "kalkulatorsederhana.py"
+            }
+        ];
+
+        const projectGrid = document.getElementById('project-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+
+        function renderProjects(filter = 'all') {
+            projectGrid.innerHTML = '';
+            
+            const filtered = filter === 'all' 
+                ? projectData 
+                : projectData.filter(p => p.category === filter);
+
+            filtered.forEach((project, index) => {
+                const card = document.createElement('div');
+                card.className = 'project-card';
+                card.innerHTML = `
+                    <div class="project-image-wrapper">
+                        <span class="category-badge">${project.category}</span>
+                        <img src="${project.image}" alt="${project.title}" onerror="this.src='placeholder.png'">
+                    </div>
+                    <div class="project-content">
+                        <h3>${project.title}</h3>
+                        <p>${project.description}</p>
+                        <a href="${project.link}" target="_blank" class="project-link">
+                            Lihat <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                `;
+                projectGrid.appendChild(card);
+            });
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        renderProjects();
+
+        document.getElementById('komentarForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const nama = document.getElementById('nama').value;
+    const alamat = document.getElementById('alamat').value;
+    const ttl = document.getElementById('ttl').value;
+    const tgl_lahir = document.getElementById('tgl_lahir').value;
+    const nohp = document.getElementById('nohp').value;
+    const username = document.getElementById('username').value;
+    const email = document.getElementById('emailInput').value;
+    const agama = document.getElementById('agama').value;
+    const ulasan = document.getElementById('ulasan').value;
+
+    const jk = document.querySelector('input[name="jk"]:checked');
+    const jenisKelamin = jk ? jk.value : '-';
+
+    const hobi = [];
+    document.querySelectorAll('input[name="hobi"]:checked').forEach(item => {
+        hobi.push(item.value);
+    });
+
+    const tanggal = new Date().toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    const tglLahirFormatted = new Date(tgl_lahir).toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    const komentarBaru = document.createElement('div');
+    komentarBaru.className = 'comment-card new-comment';
+
+    komentarBaru.innerHTML = `
+        <div class="comment-header">
+            <span class="comment-author">${nama}</span>
+            <span class="comment-date">${tanggal}</span>
+        </div>
+
+        <div class="user-data-list">
+            <div><strong>Alamat:</strong> ${alamat}</div>
+            <div><strong>Tempat Lahir:</strong> ${ttl}</div>
+            <div><strong>Tanggal Lahir:</strong> ${tglLahirFormatted}</div>
+            <div><strong>No HP:</strong> ${nohp}</div>
+            <div><strong>Username:</strong> ${username}</div>
+            <div><strong>Email:</strong> ${email}</div>
+            <div><strong>Jenis Kelamin:</strong> ${jenisKelamin}</div>
+            <div><strong>Agama:</strong> ${agama}</div>
+            <div><strong>Hobi:</strong> ${hobi.join(', ') || '-'}</div>
+        </div>
+
+        <div class="user-review">
+            <p><strong>Komentar:</strong></p>
+            <p>${ulasan}</p>
+        </div>
+    `;
+
+    document.getElementById('daftarKomentar')
+        .prepend(komentarBaru);
+
+    this.reset();
+
+    document.getElementById('msgError').style.display = 'none';
+    document.getElementById('msgSuccess').style.display = 'none';
+
+    alert('Data berhasil dikirim! ✅');
+});
+
+        document.getElementById('togglePassword').addEventListener('click', () => {
+            const passwordInput = document.getElementById('password');
+            const toggleBtn = document.getElementById('togglePassword');
+            const type = passwordInput.type === 'password' ? 'text' : 'password';
+            passwordInput.type = type;
+            toggleBtn.innerHTML = type === 'password' ? '<i class="fas fa-eye"></i>' : '<i class="fas fa-eye-slash"></i>';
+        });
+
+        document.getElementById('emailInput').addEventListener('input', function() {
+            const msgError = document.getElementById('msgError');
+            const msgSuccess = document.getElementById('msgSuccess');
+            const email = this.value;
+            
+            if (email.endsWith('@gmail.com')) {
+                msgError.style.display = 'none';
+                msgSuccess.style.display = 'block';
+            } else if (email.includes('@')) {
+                msgSuccess.style.display = 'none';
+                msgError.style.display = 'block';
+            } else {
+                msgError.style.display = 'none';
+                msgSuccess.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
